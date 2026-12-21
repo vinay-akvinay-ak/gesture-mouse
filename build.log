@@ -1,0 +1,650 @@
+﻿.\.venv\Scripts\python : 428 INFO: PyInstaller: 6.20.0, contrib hooks: 2026.11
+At line:1 char:727
++ ... p\tmp\pyi"; .\.venv\Scripts\python -m PyInstaller --noconfirm Gesture ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (428 INFO: PyIns... hooks: 2026.11:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+428 INFO: Python: 3.11.9
+532 INFO: Platform: Windows-10-10.0.26200-SP0
+532 INFO: Python environment: D:\GestureMouse_App\.venv
+627 INFO: Imported existing <module 'comtypes.gen' from 
+'D:\\GestureMouse_App\\.venv\\Lib\\site-packages\\comtypes\\gen\\__init__.py'>
+627 INFO: Using writeable comtypes cache directory: 'D:\GestureMouse_App\.venv\Lib\site-packages\comtypes\gen'
+627 INFO: Could not import comtypes.gen._C866CA3A_32F7_11D2_9602_00C04F8EE628_0_5_4: No module named 
+'comtypes.gen._C866CA3A_32F7_11D2_9602_00C04F8EE628_0_5_4'
+627 INFO: # Generating comtypes.gen._C866CA3A_32F7_11D2_9602_00C04F8EE628_0_5_4
+728 INFO: # Generating comtypes.gen.SpeechLib
+737 INFO: Could not import comtypes.gen._00020430_0000_0000_C000_000000000046_0_2_0: No module named 
+'comtypes.gen._00020430_0000_0000_C000_000000000046_0_2_0'
+737 INFO: # Generating comtypes.gen._00020430_0000_0000_C000_000000000046_0_2_0
+745 INFO: # Generating comtypes.gen.stdole
+2212 WARNING: Failed to collect submodules for 'mediapipe.tasks.python.genai.converter' because importing 
+'mediapipe.tasks.python.genai.converter' raised: ModuleNotFoundError: No module named 'torch'
+416 INFO: Imported existing <module 'comtypes.gen' from 
+'D:\\GestureMouse_App\\.venv\\Lib\\site-packages\\comtypes\\gen\\__init__.py'>
+416 INFO: Using writeable comtypes cache directory: 'D:\GestureMouse_App\.venv\Lib\site-packages\comtypes\gen'
+15415 INFO: Module search paths (PYTHONPATH):
+['D:\\GestureMouse_App',
+ 'C:\\Users\\HP\\AppData\\Local\\Programs\\Python\\Python311\\python311.zip',
+ 'C:\\Users\\HP\\AppData\\Local\\Programs\\Python\\Python311\\DLLs',
+ 'C:\\Users\\HP\\AppData\\Local\\Programs\\Python\\Python311\\Lib',
+ 'C:\\Users\\HP\\AppData\\Local\\Programs\\Python\\Python311',
+ 'D:\\GestureMouse_App\\.venv',
+ 'D:\\GestureMouse_App\\.venv\\Lib\\site-packages',
+ 'D:\\GestureMouse_App\\.venv\\Lib\\site-packages\\win32',
+ 'D:\\GestureMouse_App\\.venv\\Lib\\site-packages\\win32\\lib',
+ 'D:\\GestureMouse_App\\.venv\\Lib\\site-packages\\pythonwin',
+ 'D:\\GestureMouse_App\\src']
+16427 INFO: Appending 'binaries' from .spec
+16427 INFO: Appending 'datas' from .spec
+16525 INFO: checking Analysis
+16604 INFO: Building because hiddenimports changed
+16604 INFO: Looking for Python shared library...
+16604 INFO: Using Python shared library: C:\Users\HP\AppData\Local\Programs\Python\Python311\python311.dll
+16604 INFO: Running Analysis Analysis-00.toc
+16604 INFO: Target bytecode optimization level: 0
+16604 INFO: Initializing module dependency graph...
+16607 INFO: Initializing module graph hook caches...
+16624 INFO: Analyzing modules for base_library.zip ...
+19730 INFO: Processing standard module hook 'hook-heapq.py' from 
+'D:\\GestureMouse_App\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+19874 INFO: Processing standard module hook 'hook-encodings.py' from 
+'D:\\GestureMouse_App\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+23180 INFO: Processing standard module hook 'hook-pickle.py' from 
+'D:\\GestureMouse_App\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+25433 INFO: Caching module dependency graph...
+25489 INFO: Analyzing D:\GestureMouse_App\src\app.py
+25530 INFO: Processing standard module hook 'hook-cv2.py' from 
+'D:\\GestureMouse_App\\.venv\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+27008 INFO: Processing standard module hook 'hook-numpy.py' from 
+'D:\\GestureMouse_App\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+28255 INFO: Processing standard module hook 'hook-difflib.py' from 
+'D:\\GestureMouse_App\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+28584 INFO: Processing standard module hook 'hook-multiprocessing.util.py' from 
+'D:\\GestureMouse_App\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+28895 INFO: Processing standard module hook 'hook-xml.py' from 
+'D:\\GestureMouse_App\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+29232 INFO: Processing standard module hook 'hook-_ctypes.py' from 
+'D:\\GestureMouse_App\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+29963 INFO: Processing standard module hook 'hook-platform.py' from 
+'D:\\GestureMouse_App\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+29996 INFO: Processing standard module hook 'hook-sysconfig.py' from 
+'D:\\GestureMouse_App\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+30727 INFO: Processing standard module hook 'hook-psutil.py' from 
+'D:\\GestureMouse_App\\.venv\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+33319 INFO: Processing standard module hook 'hook-matplotlib.py' from 
+'D:\\GestureMouse_App\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+34269 INFO: Processing pre-safe-import-module hook 'hook-packaging.py' from 
+'D:\\GestureMouse_App\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+34277 INFO: SetuptoolsInfo: initializing cached setuptools info...
+35726 INFO: Processing pre-safe-import-module hook 'hook-typing_extensions.py' from 
+'D:\\GestureMouse_App\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+36336 INFO: Processing standard module hook 'hook-matplotlib.backend_bases.py' from 
+'D:\\GestureMouse_App\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+36604 INFO: Processing standard module hook 'hook-PIL.py' from 
+'D:\\GestureMouse_App\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+36724 INFO: Processing standard module hook 'hook-PIL.Image.py' from 
+'D:\\GestureMouse_App\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+37755 INFO: Processing standard module hook 'hook-xml.etree.cElementTree.py' from 
+'D:\\GestureMouse_App\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+38105 INFO: Processing standard module hook 'hook-PIL.ImageFilter.py' from 
+'D:\\GestureMouse_App\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+39250 INFO: Processing standard module hook 'hook-jinja2.py' from 
+'D:\\GestureMouse_App\\.venv\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+40179 INFO: Processing standard module hook 'hook-matplotlib.backends.py' from 
+'D:\\GestureMouse_App\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+40311 INFO: Processing standard module hook 'hook-matplotlib.pyplot.py' from 
+'D:\\GestureMouse_App\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+41753 INFO: Processing standard module hook 'hook-dateutil.py' from 
+'D:\\GestureMouse_App\\.venv\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+41784 INFO: Processing standard module hook 'hook-zoneinfo.py' from 
+'D:\\GestureMouse_App\\.venv\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+44514 INFO: Processing pre-safe-import-module hook 'hook-gi.py' from 
+'D:\\GestureMouse_App\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+44533 INFO: Processing standard module hook 'hook-certifi.py' from 
+'D:\\GestureMouse_App\\.venv\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+45079 INFO: Processing standard module hook 'hook-sounddevice.py' from 
+'D:\\GestureMouse_App\\.venv\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+45135 INFO: Processing pre-safe-import-module hook 'hook-tensorflow.py' from 
+'D:\\GestureMouse_App\\.venv\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\pre_safe_import_module'
+45766 INFO: Processing pre-find-module-path hook 'hook-tkinter.py' from 
+'D:\\GestureMouse_App\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\pre_find_module_path'
+45766 INFO: TclTkInfo: initializing cached Tcl/Tk info...
+46979 INFO: Processing standard module hook 'hook-_tkinter.py' from 
+'D:\\GestureMouse_App\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+47487 INFO: Processing standard module hook 'hook-speech_recognition.py' from 
+'D:\\GestureMouse_App\\.venv\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+47636 INFO: Processing standard module hook 'hook-urllib3.py' from 
+'D:\\GestureMouse_App\\.venv\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+47790 INFO: Processing pre-safe-import-module hook 'hook-backports.py' from 
+'D:\\GestureMouse_App\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+48511 INFO: Processing standard module hook 'hook-charset_normalizer.py' from 
+'D:\\GestureMouse_App\\.venv\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+48816 INFO: Processing standard module hook 'hook-pyttsx3.py' from 
+'D:\\GestureMouse_App\\.venv\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+51679 INFO: Processing pre-safe-import-module hook 'hook-importlib_metadata.py' from 
+'D:\\GestureMouse_App\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+51706 INFO: Processing standard module hook 'hook-customtkinter.py' from 
+'D:\\GestureMouse_App\\.venv\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+52484 INFO: Analyzing hidden import 'mediapipe.calculators.audio'
+52484 INFO: Analyzing hidden import 'mediapipe.calculators.audio.mfcc_mel_calculators_pb2'
+52488 INFO: Analyzing hidden import 'mediapipe.calculators.audio.rational_factor_resample_calculator_pb2'
+52488 INFO: Analyzing hidden import 'mediapipe.calculators.audio.resample_time_series_calculator_pb2'
+52488 INFO: Analyzing hidden import 'mediapipe.calculators.audio.spectrogram_calculator_pb2'
+52488 INFO: Analyzing hidden import 'mediapipe.calculators.audio.stabilized_log_calculator_pb2'
+52500 INFO: Analyzing hidden import 'mediapipe.calculators.audio.time_series_framer_calculator_pb2'
+52500 INFO: Analyzing hidden import 'mediapipe.calculators.core.bypass_calculator_pb2'
+52504 INFO: Analyzing hidden import 'mediapipe.calculators.core.clip_vector_size_calculator_pb2'
+52504 INFO: Analyzing hidden import 'mediapipe.calculators.core.concatenate_vector_calculator_pb2'
+52509 INFO: Analyzing hidden import 'mediapipe.calculators.core.dequantize_byte_array_calculator_pb2'
+52509 INFO: Analyzing hidden import 'mediapipe.calculators.core.get_vector_item_calculator_pb2'
+52509 INFO: Analyzing hidden import 'mediapipe.calculators.core.graph_profile_calculator_pb2'
+52509 INFO: Analyzing hidden import 'mediapipe.calculators.core.packet_cloner_calculator_pb2'
+52517 INFO: Analyzing hidden import 'mediapipe.calculators.core.packet_resampler_calculator_pb2'
+52517 INFO: Analyzing hidden import 'mediapipe.calculators.core.packet_thinner_calculator_pb2'
+52521 INFO: Analyzing hidden import 'mediapipe.calculators.core.quantize_float_vector_calculator_pb2'
+52521 INFO: Analyzing hidden import 'mediapipe.calculators.core.sequence_shift_calculator_pb2'
+52521 INFO: Analyzing hidden import 'mediapipe.calculators.image.bilateral_filter_calculator_pb2'
+52521 INFO: Analyzing hidden import 'mediapipe.calculators.image.feature_detector_calculator_pb2'
+52521 INFO: Analyzing hidden import 'mediapipe.calculators.image.image_clone_calculator_pb2'
+52521 INFO: Analyzing hidden import 'mediapipe.calculators.image.image_cropping_calculator_pb2'
+52533 INFO: Analyzing hidden import 'mediapipe.calculators.image.mask_overlay_calculator_pb2'
+52533 INFO: Analyzing hidden import 'mediapipe.calculators.image.opencv_encoded_image_to_image_frame_calculator_pb2'
+52537 INFO: Analyzing hidden import 'mediapipe.calculators.image.opencv_image_encoder_calculator_pb2'
+52537 INFO: Analyzing hidden import 'mediapipe.calculators.image.recolor_calculator_pb2'
+52542 INFO: Analyzing hidden import 'mediapipe.calculators.image.scale_image_calculator_pb2'
+52542 INFO: Analyzing hidden import 'mediapipe.calculators.image.segmentation_smoothing_calculator_pb2'
+52542 INFO: Analyzing hidden import 'mediapipe.calculators.image.set_alpha_calculator_pb2'
+52553 INFO: Analyzing hidden import 'mediapipe.calculators.internal'
+52554 INFO: Analyzing hidden import 'mediapipe.calculators.internal.callback_packet_calculator_pb2'
+52556 INFO: Analyzing hidden import 'mediapipe.calculators.tensor.audio_to_tensor_calculator_pb2'
+52558 INFO: Analyzing hidden import 'mediapipe.calculators.tensor.bert_preprocessor_calculator_pb2'
+52560 INFO: Analyzing hidden import 'mediapipe.calculators.tensor.feedback_tensors_calculator_pb2'
+52560 INFO: Analyzing hidden import 'mediapipe.calculators.tensor.landmarks_to_tensor_calculator_pb2'
+52566 INFO: Analyzing hidden import 'mediapipe.calculators.tensor.regex_preprocessor_calculator_pb2'
+52566 INFO: Analyzing hidden import 'mediapipe.calculators.tensor.tensor_converter_calculator_pb2'
+52570 INFO: Analyzing hidden import 'mediapipe.calculators.tensor.tensor_to_joints_calculator_pb2'
+52570 INFO: Analyzing hidden import 'mediapipe.calculators.tensor.tensors_readback_calculator_pb2'
+52574 INFO: Analyzing hidden import 'mediapipe.calculators.tensor.tensors_to_audio_calculator_pb2'
+52574 INFO: Analyzing hidden import 'mediapipe.calculators.tensor.vector_to_tensor_calculator_pb2'
+52574 INFO: Analyzing hidden import 'mediapipe.calculators.tflite.tflite_converter_calculator_pb2'
+52574 INFO: Analyzing hidden import 'mediapipe.calculators.tflite.tflite_custom_op_resolver_calculator_pb2'
+52583 INFO: Analyzing hidden import 'mediapipe.calculators.tflite.tflite_inference_calculator_pb2'
+52583 INFO: Analyzing hidden import 'mediapipe.calculators.tflite.tflite_tensors_to_classification_calculator_pb2'
+52587 INFO: Analyzing hidden import 'mediapipe.calculators.tflite.tflite_tensors_to_detections_calculator_pb2'
+52587 INFO: Analyzing hidden import 'mediapipe.calculators.tflite.tflite_tensors_to_landmarks_calculator_pb2'
+52587 INFO: Analyzing hidden import 'mediapipe.calculators.tflite.tflite_tensors_to_segmentation_calculator_pb2'
+52587 INFO: Analyzing hidden import 'mediapipe.calculators.util.align_hand_to_pose_in_world_calculator_pb2'
+52587 INFO: Analyzing hidden import 'mediapipe.calculators.util.annotation_overlay_calculator_pb2'
+52598 INFO: Analyzing hidden import 'mediapipe.calculators.util.combine_joints_calculator_pb2'
+52598 INFO: Analyzing hidden import 'mediapipe.calculators.util.detections_to_render_data_calculator_pb2'
+52603 INFO: Analyzing hidden import 'mediapipe.calculators.util.face_to_rect_calculator_pb2'
+52603 INFO: Analyzing hidden import 'mediapipe.calculators.util.filter_detections_calculator_pb2'
+52607 INFO: Analyzing hidden import 'mediapipe.calculators.util.flat_color_image_calculator_pb2'
+52607 INFO: Analyzing hidden import 'mediapipe.calculators.util.labels_to_render_data_calculator_pb2'
+52607 INFO: Analyzing hidden import 'mediapipe.calculators.util.landmarks_to_detection_calculator_pb2'
+52607 INFO: Analyzing hidden import 'mediapipe.calculators.util.landmarks_to_floats_calculator_pb2'
+52615 INFO: Analyzing hidden import 'mediapipe.calculators.util.landmarks_to_render_data_calculator_pb2'
+52615 INFO: Analyzing hidden import 'mediapipe.calculators.util.landmarks_transformation_calculator_pb2'
+52615 INFO: Analyzing hidden import 'mediapipe.calculators.util.latency_pb2'
+52620 INFO: Analyzing hidden import 'mediapipe.calculators.util.packet_frequency_calculator_pb2'
+52620 INFO: Analyzing hidden import 'mediapipe.calculators.util.packet_frequency_pb2'
+52620 INFO: Analyzing hidden import 'mediapipe.calculators.util.packet_latency_calculator_pb2'
+52620 INFO: Analyzing hidden import 'mediapipe.calculators.util.rect_to_render_data_calculator_pb2'
+52620 INFO: Analyzing hidden import 'mediapipe.calculators.util.rect_to_render_scale_calculator_pb2'
+52620 INFO: Analyzing hidden import 'mediapipe.calculators.util.refine_landmarks_from_heatmap_calculator_pb2'
+52631 INFO: Analyzing hidden import 'mediapipe.calculators.util.resource_provider_calculator_pb2'
+52631 INFO: Analyzing hidden import 'mediapipe.calculators.util.set_joints_visibility_calculator_pb2'
+52636 INFO: Analyzing hidden import 'mediapipe.calculators.util.timed_box_list_id_to_label_calculator_pb2'
+52637 INFO: Analyzing hidden import 'mediapipe.calculators.util.timed_box_list_to_render_data_calculator_pb2'
+52639 INFO: Analyzing hidden import 'mediapipe.calculators.util.top_k_scores_calculator_pb2'
+52639 INFO: Analyzing hidden import 'mediapipe.calculators.util.visibility_copy_calculator_pb2'
+52639 INFO: Analyzing hidden import 'mediapipe.calculators.video'
+52639 INFO: Analyzing hidden import 'mediapipe.calculators.video.box_detector_calculator_pb2'
+52653 INFO: Analyzing hidden import 'mediapipe.calculators.video.box_tracker_calculator_pb2'
+52653 INFO: Analyzing hidden import 'mediapipe.calculators.video.flow_packager_calculator_pb2'
+52663 INFO: Analyzing hidden import 'mediapipe.calculators.video.flow_to_image_calculator_pb2'
+52670 INFO: Analyzing hidden import 'mediapipe.calculators.video.motion_analysis_calculator_pb2'
+52692 INFO: Analyzing hidden import 'mediapipe.calculators.video.opencv_video_encoder_calculator_pb2'
+52694 INFO: Analyzing hidden import 'mediapipe.calculators.video.tool'
+52696 INFO: Analyzing hidden import 'mediapipe.calculators.video.tool.flow_quantizer_model_pb2'
+52696 INFO: Analyzing hidden import 'mediapipe.calculators.video.tracked_detection_manager_calculator_pb2'
+52696 INFO: Analyzing hidden import 'mediapipe.calculators.video.video_pre_stream_calculator_pb2'
+52704 INFO: Analyzing hidden import 'mediapipe.examples'
+52704 INFO: Analyzing hidden import 'mediapipe.examples.desktop'
+52704 INFO: Analyzing hidden import 'mediapipe.framework.calculator_profile_pb2'
+52704 INFO: Analyzing hidden import 'mediapipe.framework.deps'
+52704 INFO: Analyzing hidden import 'mediapipe.framework.deps.proto_descriptor_pb2'
+52717 INFO: Analyzing hidden import 'mediapipe.framework.formats.affine_transform_data_pb2'
+52718 INFO: Analyzing hidden import 'mediapipe.framework.formats.annotation.locus_pb2'
+52722 INFO: Analyzing hidden import 'mediapipe.framework.formats.image_file_properties_pb2'
+52724 INFO: Analyzing hidden import 'mediapipe.framework.formats.motion'
+52724 INFO: Analyzing hidden import 'mediapipe.framework.formats.motion.optical_flow_field_data_pb2'
+52724 INFO: Analyzing hidden import 'mediapipe.framework.graph_runtime_info_pb2'
+52724 INFO: Analyzing hidden import 'mediapipe.framework.stream_handler'
+52724 INFO: Analyzing hidden import 'mediapipe.framework.stream_handler.default_input_stream_handler_pb2'
+52724 INFO: Analyzing hidden import 'mediapipe.framework.stream_handler.fixed_size_input_stream_handler_pb2'
+52724 INFO: Analyzing hidden import 'mediapipe.framework.stream_handler.sync_set_input_stream_handler_pb2'
+52736 INFO: Analyzing hidden import 'mediapipe.framework.stream_handler.timestamp_align_input_stream_handler_pb2'
+52736 INFO: Analyzing hidden import 'mediapipe.framework.test_calculators_pb2'
+52736 INFO: Analyzing hidden import 'mediapipe.framework.thread_pool_executor_pb2'
+52744 INFO: Analyzing hidden import 'mediapipe.framework.tool.calculator_graph_template_pb2'
+52744 INFO: Analyzing hidden import 'mediapipe.framework.tool.field_data_pb2'
+52744 INFO: Analyzing hidden import 'mediapipe.framework.tool.node_chain_subgraph_pb2'
+52752 INFO: Analyzing hidden import 'mediapipe.framework.tool.packet_generator_wrapper_calculator_pb2'
+52756 INFO: Analyzing hidden import 'mediapipe.framework.tool.source_pb2'
+52756 INFO: Analyzing hidden import 'mediapipe.gpu.copy_calculator_pb2'
+52756 INFO: Analyzing hidden import 'mediapipe.gpu.gl_animation_overlay_calculator_pb2'
+52756 INFO: Analyzing hidden import 'mediapipe.gpu.gl_context_options_pb2'
+52756 INFO: Analyzing hidden import 'mediapipe.gpu.gl_scaler_calculator_pb2'
+52769 INFO: Analyzing hidden import 'mediapipe.gpu.gl_surface_sink_calculator_pb2'
+52770 INFO: Analyzing hidden import 'mediapipe.modules.face_geometry'
+52770 INFO: Analyzing hidden import 'mediapipe.modules.face_geometry.data'
+52770 INFO: Analyzing hidden import 'mediapipe.modules.face_geometry.effect_renderer_calculator_pb2'
+52776 INFO: Analyzing hidden import 'mediapipe.modules.face_geometry.env_generator_calculator_pb2'
+52776 INFO: Analyzing hidden import 'mediapipe.modules.face_geometry.geometry_pipeline_calculator_pb2'
+52776 INFO: Analyzing hidden import 'mediapipe.modules.face_geometry.libs'
+52784 INFO: Analyzing hidden import 'mediapipe.modules.face_geometry.protos.face_geometry_pb2'
+52789 INFO: Analyzing hidden import 'mediapipe.modules.face_geometry.protos.geometry_pipeline_metadata_pb2'
+52789 INFO: Analyzing hidden import 'mediapipe.modules.face_landmark'
+52789 INFO: Analyzing hidden import 'mediapipe.modules.hand_landmark'
+52789 INFO: Analyzing hidden import 'mediapipe.modules.hand_landmark.calculators'
+52789 INFO: Analyzing hidden import 'mediapipe.modules.iris_landmark'
+52789 INFO: Analyzing hidden import 'mediapipe.modules.objectron.calculators.camera_parameters_pb2'
+52789 INFO: Analyzing hidden import 'mediapipe.modules.objectron.calculators.filter_detection_calculator_pb2'
+52789 INFO: Analyzing hidden import 'mediapipe.modules.objectron.calculators.frame_annotation_tracker_calculator_pb2'
+52800 INFO: Analyzing hidden import 'mediapipe.modules.objectron.calculators.tensors_to_objects_calculator_pb2'
+52803 INFO: Analyzing hidden import 'mediapipe.modules.objectron.calculators.tflite_tensors_to_objects_calculator_pb2'
+52803 INFO: Analyzing hidden import 'mediapipe.modules.palm_detection'
+52803 INFO: Analyzing hidden import 'mediapipe.modules.pose_detection'
+52803 INFO: Analyzing hidden import 'mediapipe.modules.pose_landmark'
+52808 INFO: Analyzing hidden import 'mediapipe.modules.selfie_segmentation'
+52808 INFO: Analyzing hidden import 'mediapipe.python.calculator_graph_test'
+53106 INFO: Processing standard module hook 'hook-xml.dom.domreg.py' from 
+'D:\\GestureMouse_App\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+53714 INFO: Analyzing hidden import 'mediapipe.python.image_frame_test'
+53732 INFO: Analyzing hidden import 'mediapipe.python.image_test'
+53739 INFO: Analyzing hidden import 'mediapipe.python.packet_test'
+53779 INFO: Analyzing hidden import 'mediapipe.python.solution_base_test'
+53812 INFO: Analyzing hidden import 'mediapipe.python.solutions.drawing_utils_test'
+53816 INFO: Analyzing hidden import 'mediapipe.python.solutions.face_detection_test'
+53833 INFO: Analyzing hidden import 'mediapipe.python.solutions.face_mesh_test'
+53836 INFO: Analyzing hidden import 'mediapipe.python.solutions.hands_test'
+53850 INFO: Analyzing hidden import 'mediapipe.python.solutions.holistic_test'
+53860 INFO: Analyzing hidden import 'mediapipe.python.solutions.objectron_test'
+53868 INFO: Analyzing hidden import 'mediapipe.python.solutions.pose_test'
+53883 INFO: Analyzing hidden import 'mediapipe.python.solutions.selfie_segmentation_test'
+53883 INFO: Analyzing hidden import 'mediapipe.python.timestamp_test'
+53892 INFO: Analyzing hidden import 'mediapipe.tasks.cc.audio.core'
+53892 INFO: Analyzing hidden import 'mediapipe.tasks.cc.audio.utils'
+53892 INFO: Analyzing hidden import 'mediapipe.tasks.cc.components.calculators'
+53899 INFO: Analyzing hidden import 
+'mediapipe.tasks.cc.components.calculators.classification_aggregation_calculator_pb2'
+53901 INFO: Analyzing hidden import 'mediapipe.tasks.cc.components.calculators.score_calibration_calculator_pb2'
+53901 INFO: Analyzing hidden import 'mediapipe.tasks.cc.components.calculators.tensors_to_embeddings_calculator_pb2'
+53901 INFO: Analyzing hidden import 
+'mediapipe.tasks.cc.components.processors.proto.classification_postprocessing_graph_options_pb2'
+53909 INFO: Analyzing hidden import 
+'mediapipe.tasks.cc.components.processors.proto.detection_postprocessing_graph_options_pb2'
+53913 INFO: Analyzing hidden import 'mediapipe.tasks.cc.components.processors.proto.detector_options_pb2'
+53916 INFO: Analyzing hidden import 
+'mediapipe.tasks.cc.components.processors.proto.embedding_postprocessing_graph_options_pb2'
+53920 INFO: Analyzing hidden import 
+'mediapipe.tasks.cc.components.processors.proto.image_preprocessing_graph_options_pb2'
+53920 INFO: Analyzing hidden import 'mediapipe.tasks.cc.components.processors.proto.text_model_type_pb2'
+53920 INFO: Analyzing hidden import 
+'mediapipe.tasks.cc.components.processors.proto.text_preprocessing_graph_options_pb2'
+53925 INFO: Analyzing hidden import 'mediapipe.tasks.cc.components.utils'
+53925 INFO: Analyzing hidden import 'mediapipe.tasks.cc.core.proto.inference_subgraph_pb2'
+53925 INFO: Analyzing hidden import 'mediapipe.tasks.cc.core.proto.model_resources_calculator_pb2'
+53933 INFO: Analyzing hidden import 'mediapipe.tasks.cc.genai'
+53933 INFO: Analyzing hidden import 'mediapipe.tasks.cc.genai.inference'
+53933 INFO: Analyzing hidden import 'mediapipe.tasks.cc.genai.inference.c'
+53933 INFO: Analyzing hidden import 'mediapipe.tasks.cc.genai.inference.calculators'
+53933 INFO: Analyzing hidden import 'mediapipe.tasks.cc.genai.inference.calculators.detokenizer_calculator_pb2'
+53933 INFO: Analyzing hidden import 'mediapipe.tasks.cc.genai.inference.calculators.llm_gpu_calculator_pb2'
+53949 INFO: Analyzing hidden import 'mediapipe.tasks.cc.genai.inference.calculators.model_data_calculator_pb2'
+53949 INFO: Analyzing hidden import 'mediapipe.tasks.cc.genai.inference.calculators.tokenizer_calculator_pb2'
+53957 INFO: Analyzing hidden import 'mediapipe.tasks.cc.genai.inference.common'
+53957 INFO: Analyzing hidden import 'mediapipe.tasks.cc.genai.inference.utils'
+53957 INFO: Analyzing hidden import 'mediapipe.tasks.cc.genai.inference.utils.llm_utils'
+53957 INFO: Analyzing hidden import 'mediapipe.tasks.cc.genai.inference.utils.xnn_utils'
+53957 INFO: Analyzing hidden import 'mediapipe.tasks.cc.metadata'
+53957 INFO: Analyzing hidden import 'mediapipe.tasks.cc.metadata.python'
+53957 INFO: Analyzing hidden import 'mediapipe.tasks.cc.metadata.python._pywrap_metadata_version'
+53965 INFO: Analyzing hidden import 'mediapipe.tasks.cc.metadata.tests'
+53965 INFO: Analyzing hidden import 'mediapipe.tasks.cc.metadata.utils'
+53965 INFO: Analyzing hidden import 'mediapipe.tasks.cc.text.custom_ops'
+53965 INFO: Analyzing hidden import 'mediapipe.tasks.cc.text.custom_ops.ragged'
+53965 INFO: Analyzing hidden import 'mediapipe.tasks.cc.text.custom_ops.sentencepiece'
+53965 INFO: Analyzing hidden import 'mediapipe.tasks.cc.text.custom_ops.sentencepiece.testdata'
+53965 INFO: Analyzing hidden import 'mediapipe.tasks.cc.text.language_detector'
+53965 INFO: Analyzing hidden import 'mediapipe.tasks.cc.text.language_detector.custom_ops'
+53965 INFO: Analyzing hidden import 'mediapipe.tasks.cc.text.language_detector.custom_ops.utils'
+53973 INFO: Analyzing hidden import 'mediapipe.tasks.cc.text.language_detector.custom_ops.utils.hash'
+53973 INFO: Analyzing hidden import 'mediapipe.tasks.cc.text.language_detector.custom_ops.utils.utf'
+53973 INFO: Analyzing hidden import 'mediapipe.tasks.cc.text.tokenizers'
+53973 INFO: Analyzing hidden import 'mediapipe.tasks.cc.text.utils'
+53973 INFO: Analyzing hidden import 'mediapipe.tasks.cc.vision.core'
+53973 INFO: Analyzing hidden import 'mediapipe.tasks.cc.vision.custom_ops'
+53973 INFO: Analyzing hidden import 'mediapipe.tasks.cc.vision.face_geometry.calculators.env_generator_calculator_pb2'
+53983 INFO: Analyzing hidden import 'mediapipe.tasks.cc.vision.face_geometry.data'
+53983 INFO: Analyzing hidden import 'mediapipe.tasks.cc.vision.face_geometry.libs'
+53983 INFO: Analyzing hidden import 'mediapipe.tasks.cc.vision.face_geometry.proto.geometry_pipeline_metadata_pb2'
+53983 INFO: Analyzing hidden import 
+'mediapipe.tasks.cc.vision.face_landmarker.proto.tensors_to_face_landmarks_graph_options_pb2'
+53983 INFO: Analyzing hidden import 'mediapipe.tasks.cc.vision.face_stylizer.calculators'
+53983 INFO: Analyzing hidden import 
+'mediapipe.tasks.cc.vision.face_stylizer.calculators.tensors_to_image_calculator_pb2'
+53983 INFO: Analyzing hidden import 'mediapipe.tasks.cc.vision.gesture_recognizer.calculators'
+53983 INFO: Analyzing hidden import 
+'mediapipe.tasks.cc.vision.gesture_recognizer.calculators.combined_prediction_calculator_pb2'
+53983 INFO: Analyzing hidden import 
+'mediapipe.tasks.cc.vision.gesture_recognizer.calculators.landmarks_to_matrix_calculator_pb2'
+53997 INFO: Analyzing hidden import 'mediapipe.tasks.cc.vision.hand_detector.proto.hand_detector_result_pb2'
+53998 INFO: Analyzing hidden import 'mediapipe.tasks.cc.vision.hand_landmarker.calculators'
+53998 INFO: Analyzing hidden import 
+'mediapipe.tasks.cc.vision.hand_landmarker.calculators.hand_association_calculator_pb2'
+53998 INFO: Analyzing hidden import 'mediapipe.tasks.cc.vision.image_generator'
+53998 INFO: Analyzing hidden import 'mediapipe.tasks.cc.vision.image_generator.diffuser'
+53998 INFO: Analyzing hidden import 
+'mediapipe.tasks.cc.vision.image_generator.diffuser.stable_diffusion_iterate_calculator_pb2'
+54006 INFO: Analyzing hidden import 'mediapipe.tasks.cc.vision.image_generator.proto'
+54006 INFO: Analyzing hidden import 
+'mediapipe.tasks.cc.vision.image_generator.proto.conditioned_image_graph_options_pb2'
+54006 INFO: Analyzing hidden import 'mediapipe.tasks.cc.vision.image_generator.proto.control_plugin_graph_options_pb2'
+54006 INFO: Analyzing hidden import 'mediapipe.tasks.cc.vision.image_generator.proto.image_generator_graph_options_pb2'
+54016 INFO: Analyzing hidden import 'mediapipe.tasks.cc.vision.interactive_segmenter'
+54016 INFO: Analyzing hidden import 'mediapipe.tasks.cc.vision.utils'
+54016 INFO: Analyzing hidden import 'mediapipe.tasks.cc.vision.utils.ghum'
+54016 INFO: Analyzing hidden import 'mediapipe.tasks.python.benchmark'
+54016 INFO: Analyzing hidden import 'mediapipe.tasks.python.benchmark.benchmark_utils'
+54016 INFO: Analyzing hidden import 'mediapipe.tasks.python.benchmark.vision'
+54016 INFO: Analyzing hidden import 'mediapipe.tasks.python.benchmark.vision.benchmark'
+54016 INFO: Analyzing hidden import 'mediapipe.tasks.python.genai.bundler'
+54177 INFO: Analyzing hidden import 'mediapipe.tasks.python.genai.bundler.llm_bundler_test'
+54193 INFO: Analyzing hidden import 'mediapipe.tasks.python.metadata.metadata'
+55353 INFO: Analyzing hidden import 'mediapipe.tasks.python.metadata.metadata_displayer_cli'
+55360 INFO: Analyzing hidden import 'mediapipe.tasks.python.metadata.metadata_writers.face_stylizer'
+55411 INFO: Analyzing hidden import 'mediapipe.tasks.python.metadata.metadata_writers.image_classifier'
+55411 INFO: Analyzing hidden import 'mediapipe.tasks.python.metadata.metadata_writers.image_segmenter'
+55434 INFO: Analyzing hidden import 'mediapipe.tasks.python.metadata.metadata_writers.object_detector'
+55524 INFO: Analyzing hidden import 'mediapipe.tasks.python.metadata.metadata_writers.text_classifier'
+55526 INFO: Analyzing hidden import 'mediapipe.tasks.python.test'
+55526 INFO: Analyzing hidden import 'mediapipe.tasks.python.test.audio'
+55526 INFO: Analyzing hidden import 'mediapipe.tasks.python.test.audio.audio_classifier_test'
+55556 INFO: Processing standard module hook 'hook-scipy.py' from 
+'D:\\GestureMouse_App\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+55776 INFO: Processing standard module hook 'hook-pycparser.py' from 
+'D:\\GestureMouse_App\\.venv\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+56025 INFO: Processing standard module hook 'hook-setuptools.py' from 
+'D:\\GestureMouse_App\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+56036 INFO: Processing pre-safe-import-module hook 'hook-distutils.py' from 
+'D:\\GestureMouse_App\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+56036 INFO: Processing pre-find-module-path hook 'hook-distutils.py' from 
+'D:\\GestureMouse_App\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\pre_find_module_path'
+57608 INFO: Processing standard module hook 'hook-distutils.py' from 
+'D:\\GestureMouse_App\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+57697 INFO: Processing standard module hook 'hook-distutils.util.py' from 
+'D:\\GestureMouse_App\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+57745 INFO: Processing standard module hook 'hook-_osx_support.py' from 
+'D:\\GestureMouse_App\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+58107 INFO: Processing standard module hook 'hook-pkg_resources.py' from 
+'D:\\GestureMouse_App\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+62424 INFO: Processing standard module hook 'hook-scipy.io.matlab.py' from 
+'D:\\GestureMouse_App\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+63551 INFO: Processing standard module hook 'hook-scipy.linalg.py' from 
+'D:\\GestureMouse_App\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+63834 INFO: Processing standard module hook 'hook-scipy.special._ufuncs.py' from 
+'D:\\GestureMouse_App\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+65842 INFO: Processing standard module hook 'hook-scipy.spatial._ckdtree.py' from 
+'D:\\GestureMouse_App\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+66951 INFO: Processing standard module hook 'hook-scipy.spatial.transform.rotation.py' from 
+'D:\\GestureMouse_App\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+68715 INFO: Processing standard module hook 'hook-scipy.stats._stats.py' from 
+'D:\\GestureMouse_App\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+69531 INFO: Processing standard module hook 'hook-scipy.sparse.csgraph.py' from 
+'D:\\GestureMouse_App\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+70910 INFO: Processing standard module hook 'hook-scipy.special._ellip_harm_2.py' from 
+'D:\\GestureMouse_App\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+72044 INFO: Analyzing hidden import 'mediapipe.tasks.python.test.audio.audio_embedder_test'
+72055 INFO: Analyzing hidden import 'mediapipe.tasks.python.test.text'
+72055 INFO: Analyzing hidden import 'mediapipe.tasks.python.test.text.language_detector_test'
+72071 INFO: Analyzing hidden import 'mediapipe.tasks.python.test.text.text_classifier_test'
+72077 INFO: Analyzing hidden import 'mediapipe.tasks.python.test.text.text_embedder_test'
+72088 INFO: Analyzing hidden import 'mediapipe.tasks.python.test.vision'
+72088 INFO: Analyzing hidden import 'mediapipe.tasks.python.test.vision.face_aligner_test'
+72088 INFO: Analyzing hidden import 'mediapipe.tasks.python.test.vision.face_detector_test'
+72111 INFO: Analyzing hidden import 'mediapipe.tasks.python.test.vision.face_landmarker_test'
+72137 INFO: Analyzing hidden import 'mediapipe.tasks.python.test.vision.face_stylizer_test'
+72143 INFO: Analyzing hidden import 'mediapipe.tasks.python.test.vision.hand_landmarker_test'
+72171 INFO: Analyzing hidden import 'mediapipe.tasks.python.test.vision.holistic_landmarker_test'
+72190 INFO: Analyzing hidden import 'mediapipe.tasks.python.test.vision.image_classifier_test'
+72216 INFO: Analyzing hidden import 'mediapipe.tasks.python.test.vision.image_embedder_test'
+72237 INFO: Analyzing hidden import 'mediapipe.tasks.python.test.vision.image_segmenter_test'
+72254 INFO: Analyzing hidden import 'mediapipe.tasks.python.test.vision.interactive_segmenter_test'
+72272 INFO: Analyzing hidden import 'mediapipe.tasks.python.test.vision.object_detector_test'
+72289 INFO: Analyzing hidden import 'mediapipe.tasks.python.test.vision.pose_landmarker_test'
+72305 INFO: Analyzing hidden import 'mediapipe.util.analytics'
+72314 INFO: Analyzing hidden import 'mediapipe.util.analytics.mediapipe_log_extension_pb2'
+72314 INFO: Analyzing hidden import 'mediapipe.util.audio_decoder_pb2'
+72321 INFO: Analyzing hidden import 'mediapipe.util.sequence'
+72321 INFO: Analyzing hidden import 'mediapipe.util.sequence.media_sequence'
+72475 INFO: Analyzing hidden import 'mediapipe.util.sequence.media_sequence_test'
+72515 INFO: Analyzing hidden import 'mediapipe.util.sequence.media_sequence_util_test'
+72554 INFO: Analyzing hidden import 'mediapipe.util.tracking.camera_motion_pb2'
+72556 INFO: Analyzing hidden import 'mediapipe.util.tracking.frame_selection_pb2'
+72569 INFO: Analyzing hidden import 'mediapipe.util.tracking.push_pull_filtering_pb2'
+72571 INFO: Analyzing hidden import 'cv2.config'
+72571 INFO: Analyzing hidden import 'cv2.config-3'
+72579 INFO: Analyzing hidden import 'cv2.cv2'
+72579 INFO: Analyzing hidden import 'cv2.data'
+72579 INFO: Analyzing hidden import 'cv2.gapi'
+72611 INFO: Analyzing hidden import 'cv2.load_config_py2'
+72611 INFO: Analyzing hidden import 'cv2.mat_wrapper'
+72611 INFO: Analyzing hidden import 'cv2.misc'
+72619 INFO: Analyzing hidden import 'cv2.typing'
+72620 INFO: Analyzing hidden import 'cv2.utils'
+72620 INFO: Analyzing hidden import 'pyttsx3.drivers'
+72620 INFO: Analyzing hidden import 'pyttsx3.drivers._espeak'
+72652 INFO: Analyzing hidden import 'pyttsx3.drivers.avspeech'
+72669 INFO: Analyzing hidden import 'pyttsx3.drivers.dummy'
+72669 INFO: Analyzing hidden import 'pyttsx3.drivers.espeak'
+72686 INFO: Analyzing hidden import 'pyttsx3.drivers.nsss'
+72702 INFO: Analyzing hidden import 'pyttsx3.drivers.sapi5'
+72924 INFO: Processing standard module hook 'hook-comtypes.client.py' from 
+'D:\\GestureMouse_App\\.venv\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+73991 INFO: Processing standard module hook 'hook-pythoncom.py' from 
+'D:\\GestureMouse_App\\.venv\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+74569 INFO: Processing standard module hook 'hook-pywintypes.py' from 
+'D:\\GestureMouse_App\\.venv\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+74862 INFO: Analyzing hidden import 'speech_recognition.__main__'
+74862 INFO: Analyzing hidden import 'speech_recognition.cli'
+74871 INFO: Analyzing hidden import 'pyjokes.cli'
+74875 INFO: Analyzing hidden import 'comtypes.clear_cache'
+74879 INFO: Analyzing hidden import 'comtypes.gen.stdole'
+74881 INFO: Analyzing hidden import 'comtypes.git'
+74887 INFO: Analyzing hidden import 'comtypes.logutil'
+74889 INFO: Analyzing hidden import 'comtypes.malloc'
+74895 INFO: Analyzing hidden import 'comtypes.server.automation'
+74899 INFO: Analyzing hidden import 'comtypes.server.connectionpoints'
+74912 INFO: Analyzing hidden import 'comtypes.server.inprocserver'
+74912 INFO: Analyzing hidden import 'comtypes.server.localserver'
+74931 INFO: Analyzing hidden import 'comtypes.server.register'
+74958 INFO: Analyzing hidden import 'comtypes.shelllink'
+74979 INFO: Analyzing hidden import 'comtypes.test'
+74990 INFO: Analyzing hidden import 'comtypes.test.TestComServer'
+74996 INFO: Analyzing hidden import 'comtypes.test.TestDispServer'
+75003 INFO: Analyzing hidden import 'comtypes.test.find_memleak'
+75005 INFO: Analyzing hidden import 'comtypes.test.gdi_helper'
+75012 INFO: Analyzing hidden import 'comtypes.test.monikers_helper'
+75021 INFO: Analyzing hidden import 'comtypes.test.runtests'
+75021 INFO: Analyzing hidden import 'comtypes.test.setup'
+75021 INFO: Analyzing hidden import 'comtypes.test.test_BSTR'
+75030 INFO: Analyzing hidden import 'comtypes.test.test_DISPPARAMS'
+75030 INFO: Analyzing hidden import 'comtypes.test.test_GUID'
+75030 INFO: Analyzing hidden import 'comtypes.test.test_QueryService'
+75038 INFO: Analyzing hidden import 'comtypes.test.test_agilent'
+75048 INFO: Analyzing hidden import 'comtypes.test.test_avmc'
+75050 INFO: Analyzing hidden import 'comtypes.test.test_basic'
+75054 INFO: Analyzing hidden import 'comtypes.test.test_bctx'
+75063 INFO: Analyzing hidden import 'comtypes.test.test_casesensitivity'
+75063 INFO: Analyzing hidden import 'comtypes.test.test_classfactory'
+75071 INFO: Analyzing hidden import 'comtypes.test.test_clear_cache'
+75077 INFO: Analyzing hidden import 'comtypes.test.test_client'
+75095 INFO: Analyzing hidden import 'comtypes.test.test_client_dynamic'
+75103 INFO: Analyzing hidden import 'comtypes.test.test_client_regenerate_modules'
+75111 INFO: Analyzing hidden import 'comtypes.test.test_collections'
+75119 INFO: Analyzing hidden import 'comtypes.test.test_comobject'
+75137 INFO: Analyzing hidden import 'comtypes.test.test_compatibility_tlbparser_VT_I1_assignment'
+75169 INFO: Analyzing hidden import 'comtypes.test.test_comserver'
+75179 INFO: Processing pre-safe-import-module hook 'hook-win32com.py' from 
+'D:\\GestureMouse_App\\.venv\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\pre_safe_import_module'
+75441 INFO: Processing standard module hook 'hook-win32com.py' from 
+'D:\\GestureMouse_App\\.venv\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+76010 INFO: Analyzing hidden import 'comtypes.test.test_connectionpoints'
+76018 INFO: Analyzing hidden import 'comtypes.test.test_cpp_safearray'
+76025 INFO: Analyzing hidden import 'comtypes.test.test_createwrappers'
+76035 INFO: Analyzing hidden import 'comtypes.test.test_dict'
+76043 INFO: Analyzing hidden import 'comtypes.test.test_dispifc_records'
+76043 INFO: Analyzing hidden import 'comtypes.test.test_dispifc_safearrays'
+76051 INFO: Analyzing hidden import 'comtypes.test.test_dispinterface'
+76058 INFO: Analyzing hidden import 'comtypes.test.test_dyndispatch'
+76067 INFO: Analyzing hidden import 'comtypes.test.test_errorinfo'
+76076 INFO: Analyzing hidden import 'comtypes.test.test_eventinterface'
+76092 INFO: Analyzing hidden import 'comtypes.test.test_excel'
+76102 INFO: Analyzing hidden import 'comtypes.test.test_findgendir'
+76108 INFO: Analyzing hidden import 'comtypes.test.test_fixed_point_marshaling'
+76125 INFO: Analyzing hidden import 'comtypes.test.test_fixed_point_numbers'
+76245 INFO: Analyzing hidden import 'comtypes.test.test_getactiveobj'
+76258 INFO: Analyzing hidden import 'comtypes.test.test_git'
+76258 INFO: Analyzing hidden import 'comtypes.test.test_hresult'
+76274 INFO: Analyzing hidden import 'comtypes.test.test_ienum'
+76274 INFO: Analyzing hidden import 'comtypes.test.test_imfattributes'
+76279 INFO: Analyzing hidden import 'comtypes.test.test_inout_args'
+76308 INFO: Analyzing hidden import 'comtypes.test.test_logutil'
+76323 INFO: Analyzing hidden import 'comtypes.test.test_malloc'
+76324 INFO: Analyzing hidden import 'comtypes.test.test_messageloop'
+76334 INFO: Analyzing hidden import 'comtypes.test.test_midl_safearray_create'
+76350 INFO: Analyzing hidden import 'comtypes.test.test_moniker'
+76383 INFO: Analyzing hidden import 'comtypes.test.test_msscript'
+76392 INFO: Analyzing hidden import 'comtypes.test.test_npsupport'
+76416 INFO: Analyzing hidden import 'comtypes.test.test_outparam'
+76423 INFO: Analyzing hidden import 'comtypes.test.test_packing'
+76424 INFO: Analyzing hidden import 'comtypes.test.test_persist'
+76432 INFO: Analyzing hidden import 'comtypes.test.test_pump_events'
+76432 INFO: Analyzing hidden import 'comtypes.test.test_puredispatch'
+76442 INFO: Analyzing hidden import 'comtypes.test.test_record_safearray_bstr'
+76466 INFO: Analyzing hidden import 'comtypes.test.test_record_safearray_value'
+76489 INFO: Analyzing hidden import 'comtypes.test.test_recordinfo'
+76490 INFO: Analyzing hidden import 'comtypes.test.test_rot'
+76499 INFO: Analyzing hidden import 'comtypes.test.test_safearray'
+76516 INFO: Analyzing hidden import 'comtypes.test.test_sapi'
+76516 INFO: Analyzing hidden import 'comtypes.test.test_server'
+76523 INFO: Analyzing hidden import 'comtypes.test.test_server_automation'
+76531 INFO: Analyzing hidden import 'comtypes.test.test_server_register'
+76556 INFO: Analyzing hidden import 'comtypes.test.test_shelllink'
+76574 INFO: Analyzing hidden import 'comtypes.test.test_showevents'
+76574 INFO: Analyzing hidden import 'comtypes.test.test_storage'
+76590 INFO: Analyzing hidden import 'comtypes.test.test_stream'
+76623 INFO: Analyzing hidden import 'comtypes.test.test_string_safearray_inside_variant'
+76623 INFO: Analyzing hidden import 'comtypes.test.test_subinterface'
+76639 INFO: Analyzing hidden import 'comtypes.test.test_typeannotator'
+76645 INFO: Analyzing hidden import 'comtypes.test.test_typeinfo'
+76663 INFO: Analyzing hidden import 'comtypes.test.test_typeinfo_create'
+76689 INFO: Analyzing hidden import 'comtypes.test.test_urlhistory'
+76710 INFO: Analyzing hidden import 'comtypes.test.test_util'
+76723 INFO: Analyzing hidden import 'comtypes.test.test_variant'
+76758 INFO: Analyzing hidden import 'comtypes.test.test_variant_error'
+76758 INFO: Analyzing hidden import 'comtypes.test.test_variant_outparam'
+76767 INFO: Analyzing hidden import 'comtypes.test.test_viewobject'
+76792 INFO: Analyzing hidden import 'comtypes.test.test_w_getopt'
+76792 INFO: Analyzing hidden import 'comtypes.test.test_win32com_interop'
+76806 INFO: Analyzing hidden import 'comtypes.test.test_word'
+76806 INFO: Processing module hooks (post-graph stage)...
+76806 WARNING: Hidden import "pycparser.lextab" not found!
+76813 WARNING: Hidden import "pycparser.yacctab" not found!
+76878 INFO: Processing standard module hook 'hook-matplotlib.backends.py' from 
+'D:\\GestureMouse_App\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+76878 INFO: Matplotlib backend selection method: automatic discovery of used backends
+77682 INFO: Trying determine the default backend as first importable candidate from the list: ['QtAgg', 'Qt5Agg', 
+'Gtk4Agg', 'Gtk3Agg', 'TkAgg', 'WxAgg']
+82287 INFO: Selected matplotlib backends: ['TkAgg']
+82840 INFO: Processing standard module hook 'hook-PIL.SpiderImagePlugin.py' from 
+'D:\\GestureMouse_App\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+83932 WARNING: Hidden import "scipy.special._cdflib" not found!
+84016 INFO: Processing standard module hook 'hook-setuptools._vendor.importlib_metadata.py' from 
+'D:\\GestureMouse_App\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+84188 INFO: Processing standard module hook 'hook-setuptools._vendor.jaraco.text.py' from 
+'D:\\GestureMouse_App\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+85427 INFO: Processing standard module hook 'hook-_tkinter.py' from 
+'D:\\GestureMouse_App\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+85427 INFO: Processing standard module hook 'hook-tzdata.py' from 
+'D:\\GestureMouse_App\\.venv\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+86886 INFO: Performing binary vs. data reclassification (2801 entries)
+87373 INFO: Looking for ctypes DLLs
+87544 WARNING: Ignoring AppKit.framework/AppKit imported from 
+D:\GestureMouse_App\.venv\Lib\site-packages\darkdetect\_mac_detect.py - only basenames are supported with ctypes 
+imports!
+88754 INFO: Analyzing run-time hooks ...
+88768 INFO: Including run-time hook 'pyi_rth_pkgutil.py' from 
+'D:\\GestureMouse_App\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks'
+88768 INFO: Including run-time hook 'pyi_rth_multiprocessing.py' from 
+'D:\\GestureMouse_App\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks'
+88777 INFO: Including run-time hook 'pyi_rth_inspect.py' from 
+'D:\\GestureMouse_App\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks'
+88783 INFO: Including run-time hook 'pyi_rth__tkinter.py' from 
+'D:\\GestureMouse_App\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks'
+88785 INFO: Including run-time hook 'pyi_rth_pywintypes.py' from 
+'D:\\GestureMouse_App\\.venv\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\rthooks'
+88787 INFO: Including run-time hook 'pyi_rth_pythoncom.py' from 
+'D:\\GestureMouse_App\\.venv\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\rthooks'
+88787 INFO: Including run-time hook 'pyi_rth_setuptools.py' from 
+'D:\\GestureMouse_App\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks'
+88787 INFO: Including run-time hook 'pyi_rth_pkgres.py' from 
+'D:\\GestureMouse_App\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks'
+88799 INFO: Including run-time hook 'pyi_rth_mplconfig.py' from 
+'D:\\GestureMouse_App\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks'
+88799 INFO: Processing pre-find-module-path hook 'hook-_pyi_rth_utils.py' from 
+'D:\\GestureMouse_App\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\pre_find_module_path'
+88799 INFO: Processing standard module hook 'hook-_pyi_rth_utils.py' from 
+'D:\\GestureMouse_App\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+89039 INFO: Creating base_library.zip...
+89126 INFO: Looking for dynamic libraries
+D:\GestureMouse_App\.venv\Lib\site-packages\PyInstaller\building\build_main.py:227: UserWarning: The numpy.array_api 
+submodule is still experimental. See NEP 47.
+  __import__(package)
+96059 INFO: Extra DLL search directories (AddDllDirectory): 
+['D:\\GestureMouse_App\\.venv\\Lib\\site-packages\\numpy.libs', 
+'D:\\GestureMouse_App\\.venv\\Lib\\site-packages\\cv2\\../../x64/vc14/bin', 
+'D:\\GestureMouse_App\\.venv\\Lib\\site-packages\\scipy.libs', 
+'D:\\GestureMouse_App\\.venv\\Lib\\site-packages\\sentencepiece.libs']
+96059 INFO: Extra DLL search directories (PATH): 
+['D:\\GestureMouse_App\\.venv\\Lib\\site-packages\\cv2\\../../x64/vc14/bin']
+101739 INFO: Warnings written to D:\GestureMouse_App\build\GestureMouse\warn-GestureMouse.txt
+102154 INFO: Graph cross-reference written to D:\GestureMouse_App\build\GestureMouse\xref-GestureMouse.html
+102372 INFO: checking PYZ
+102388 INFO: Building because toc changed
+102388 INFO: Building PYZ (ZlibArchive) D:\GestureMouse_App\build\GestureMouse\PYZ-00.pyz
+105966 INFO: Building PYZ (ZlibArchive) D:\GestureMouse_App\build\GestureMouse\PYZ-00.pyz completed successfully.
+106059 INFO: checking PKG
+106059 INFO: Building because toc changed
+106059 INFO: Building PKG (CArchive) GestureMouse.pkg
+106157 INFO: Building PKG (CArchive) GestureMouse.pkg completed successfully.
+106161 INFO: Bootloader D:\GestureMouse_App\.venv\Lib\site-packages\PyInstaller\bootloader\Windows-64bit-intel\runw.exe
+106161 INFO: checking EXE
+106163 INFO: Building because toc changed
+106163 INFO: Building EXE from EXE-00.toc
+106171 INFO: Copying bootloader EXE to D:\GestureMouse_App\build\GestureMouse\GestureMouse.exe
+106187 INFO: Copying icon to EXE
+106196 INFO: Copying 0 resources to EXE
+106196 INFO: Embedding manifest in EXE
+106277 INFO: Appending PKG archive to EXE
+106305 INFO: Fixing EXE headers
+106519 INFO: Building EXE from EXE-00.toc completed successfully.
+106557 INFO: checking COLLECT
+106590 INFO: Removing dir D:\GestureMouse_App\dist\GestureMouse
+112088 INFO: Building COLLECT COLLECT-00.toc
+123568 INFO: Building COLLECT COLLECT-00.toc completed successfully.
+123650 INFO: Build complete! The results are available in: D:\GestureMouse_App\dist

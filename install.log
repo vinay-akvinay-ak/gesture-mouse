@@ -1,0 +1,347 @@
+﻿Collecting mediapipe==0.10.21 (from -r requirements.txt (line 4))
+  Downloading mediapipe-0.10.21-cp311-cp311-win_amd64.whl.metadata (10 kB)
+Collecting opencv-python==4.11.0.86 (from -r requirements.txt (line 5))
+  Downloading opencv_python-4.11.0.86-cp37-abi3-win_amd64.whl.metadata (20 kB)
+Collecting numpy<2 (from -r requirements.txt (line 6))
+  Downloading numpy-1.26.4-cp311-cp311-win_amd64.whl.metadata (61 kB)
+Collecting matplotlib (from -r requirements.txt (line 7))
+  Downloading matplotlib-3.11.2-cp311-cp311-win_amd64.whl.metadata (80 kB)
+Collecting pyautogui==0.9.54 (from -r requirements.txt (line 8))
+  Downloading PyAutoGUI-0.9.54.tar.gz (61 kB)
+  Installing build dependencies: started
+  Installing build dependencies: finished with status 'done'
+  Getting requirements to build wheel: started
+  Getting requirements to build wheel: finished with status 'done'
+  Preparing metadata (pyproject.toml): started
+  Preparing metadata (pyproject.toml): finished with status 'done'
+Collecting SpeechRecognition==3.16.1 (from -r requirements.txt (line 9))
+  Downloading speechrecognition-3.16.1-py3-none-any.whl.metadata (28 kB)
+Collecting pyaudio==0.2.14 (from -r requirements.txt (line 10))
+  Downloading PyAudio-0.2.14-cp311-cp311-win_amd64.whl.metadata (2.7 kB)
+Collecting pyttsx3==2.99 (from -r requirements.txt (line 11))
+  Downloading pyttsx3-2.99-py3-none-any.whl.metadata (6.2 kB)
+Collecting comtypes (from -r requirements.txt (line 12))
+  Downloading comtypes-1.5.0-py3-none-any.whl.metadata (7.6 kB)
+Collecting pywin32 (from -r requirements.txt (line 13))
+  Downloading pywin32-312-cp311-cp311-win_amd64.whl.metadata (11 kB)
+Collecting wikipedia==1.4.0 (from -r requirements.txt (line 14))
+  Downloading wikipedia-1.4.0.tar.gz (27 kB)
+  Installing build dependencies: started
+  Installing build dependencies: finished with status 'done'
+  Getting requirements to build wheel: started
+  Getting requirements to build wheel: finished with status 'done'
+  Preparing metadata (pyproject.toml): started
+  Preparing metadata (pyproject.toml): finished with status 'done'
+Collecting pywhatkit==5.4 (from -r requirements.txt (line 15))
+  Downloading pywhatkit-5.4-py3-none-any.whl.metadata (5.5 kB)
+Collecting psutil (from -r requirements.txt (line 16))
+  Downloading psutil-7.2.2-cp37-abi3-win_amd64.whl.metadata (22 kB)
+Collecting pyjokes (from -r requirements.txt (line 17))
+  Downloading pyjokes-0.8.3-py3-none-any.whl.metadata (3.4 kB)
+Collecting customtkinter==5.2.2 (from -r requirements.txt (line 18))
+  Downloading customtkinter-5.2.2-py3-none-any.whl.metadata (677 bytes)
+Collecting pillow (from -r requirements.txt (line 19))
+  Downloading pillow-13.0.0-cp311-cp311-win_amd64.whl.metadata (9.3 kB)
+Collecting pyinstaller==6.20.0 (from -r requirements.txt (line 20))
+  Downloading pyinstaller-6.20.0-py3-none-win_amd64.whl.metadata (8.5 kB)
+Collecting absl-py (from mediapipe==0.10.21->-r requirements.txt (line 4))
+  Downloading absl_py-2.5.1-py3-none-any.whl.metadata (3.3 kB)
+Collecting attrs>=19.1.0 (from mediapipe==0.10.21->-r requirements.txt (line 4))
+  Downloading attrs-26.1.0-py3-none-any.whl.metadata (8.8 kB)
+Collecting flatbuffers>=2.0 (from mediapipe==0.10.21->-r requirements.txt (line 4))
+  Downloading flatbuffers-26.12.11-py3-none-any.whl.metadata (937 bytes)
+Collecting jax (from mediapipe==0.10.21->-r requirements.txt (line 4))
+  Downloading jax-0.10.2-py3-none-any.whl.metadata (13 kB)
+Collecting jaxlib (from mediapipe==0.10.21->-r requirements.txt (line 4))
+  Downloading jaxlib-0.10.2-cp311-cp311-win_amd64.whl.metadata (1.4 kB)
+Collecting opencv-contrib-python (from mediapipe==0.10.21->-r requirements.txt (line 4))
+  Downloading opencv_contrib_python-5.1.0.95-cp37-abi3-win_amd64.whl.metadata (21 kB)
+Collecting protobuf<5,>=4.25.3 (from mediapipe==0.10.21->-r requirements.txt (line 4))
+  Downloading protobuf-4.25.9-cp310-abi3-win_amd64.whl.metadata (541 bytes)
+Collecting sounddevice>=0.4.4 (from mediapipe==0.10.21->-r requirements.txt (line 4))
+  Downloading sounddevice-0.5.6-py3-none-win_amd64.whl.metadata (1.4 kB)
+Collecting sentencepiece (from mediapipe==0.10.21->-r requirements.txt (line 4))
+  Downloading sentencepiece-0.2.3-cp311-cp311-win_amd64.whl.metadata (35 kB)
+Collecting pymsgbox (from pyautogui==0.9.54->-r requirements.txt (line 8))
+  Downloading pymsgbox-2.0.1-py3-none-any.whl.metadata (4.4 kB)
+Collecting pytweening>=1.0.4 (from pyautogui==0.9.54->-r requirements.txt (line 8))
+  Downloading pytweening-1.2.0.tar.gz (171 kB)
+  Installing build dependencies: started
+  Installing build dependencies: finished with status 'done'
+  Getting requirements to build wheel: started
+  Getting requirements to build wheel: finished with status 'done'
+  Preparing metadata (pyproject.toml): started
+  Preparing metadata (pyproject.toml): finished with status 'done'
+Collecting pyscreeze>=0.1.21 (from pyautogui==0.9.54->-r requirements.txt (line 8))
+  Downloading pyscreeze-1.0.1.tar.gz (27 kB)
+  Installing build dependencies: started
+  Installing build dependencies: finished with status 'done'
+  Getting requirements to build wheel: started
+  Getting requirements to build wheel: finished with status 'done'
+  Preparing metadata (pyproject.toml): started
+  Preparing metadata (pyproject.toml): finished with status 'done'
+Collecting pygetwindow>=0.0.5 (from pyautogui==0.9.54->-r requirements.txt (line 8))
+  Downloading PyGetWindow-0.0.9.tar.gz (9.7 kB)
+  Installing build dependencies: started
+  Installing build dependencies: finished with status 'done'
+  Getting requirements to build wheel: started
+  Getting requirements to build wheel: finished with status 'done'
+  Preparing metadata (pyproject.toml): started
+  Preparing metadata (pyproject.toml): finished with status 'done'
+Collecting mouseinfo (from pyautogui==0.9.54->-r requirements.txt (line 8))
+  Downloading MouseInfo-0.1.3.tar.gz (10 kB)
+  Installing build dependencies: started
+  Installing build dependencies: finished with status 'done'
+  Getting requirements to build wheel: started
+  Getting requirements to build wheel: finished with status 'done'
+  Preparing metadata (pyproject.toml): started
+  Preparing metadata (pyproject.toml): finished with status 'done'
+Collecting typing-extensions (from SpeechRecognition==3.16.1->-r requirements.txt (line 9))
+  Downloading typing_extensions-4.16.0-py3-none-any.whl.metadata (3.3 kB)
+Collecting pypiwin32 (from pyttsx3==2.99->-r requirements.txt (line 11))
+  Downloading pypiwin32-223-py3-none-any.whl.metadata (236 bytes)
+Collecting beautifulsoup4 (from wikipedia==1.4.0->-r requirements.txt (line 14))
+  Downloading beautifulsoup4-4.15.0-py3-none-any.whl.metadata (3.8 kB)
+Collecting requests<3.0.0,>=2.0.0 (from wikipedia==1.4.0->-r requirements.txt (line 14))
+  Downloading requests-2.34.2-py3-none-any.whl.metadata (4.8 kB)
+Collecting Flask (from pywhatkit==5.4->-r requirements.txt (line 15))
+  Downloading flask-3.1.3-py3-none-any.whl.metadata (3.2 kB)
+Collecting darkdetect (from customtkinter==5.2.2->-r requirements.txt (line 18))
+  Downloading darkdetect-0.8.0-py3-none-any.whl.metadata (3.6 kB)
+Collecting packaging (from customtkinter==5.2.2->-r requirements.txt (line 18))
+  Downloading packaging-26.4-py3-none-any.whl.metadata (3.5 kB)
+Collecting altgraph (from pyinstaller==6.20.0->-r requirements.txt (line 20))
+  Downloading altgraph-0.17.5-py2.py3-none-any.whl.metadata (7.5 kB)
+Collecting pefile>=2022.5.30 (from pyinstaller==6.20.0->-r requirements.txt (line 20))
+  Downloading pefile-2024.8.26-py3-none-any.whl.metadata (1.4 kB)
+Collecting pyinstaller-hooks-contrib>=2026.4 (from pyinstaller==6.20.0->-r requirements.txt (line 20))
+  Downloading pyinstaller_hooks_contrib-2026.11-py3-none-any.whl.metadata (16 kB)
+Collecting pywin32-ctypes>=0.2.1 (from pyinstaller==6.20.0->-r requirements.txt (line 20))
+  Downloading pywin32_ctypes-0.2.3-py3-none-any.whl.metadata (3.9 kB)
+Requirement already satisfied: setuptools>=42.0.0 in .\.venv\Lib\site-packages (from pyinstaller==6.20.0->-r requirements.txt (line 20)) (65.5.0)
+Collecting charset_normalizer<4,>=2 (from requests<3.0.0,>=2.0.0->wikipedia==1.4.0->-r requirements.txt (line 14))
+  Downloading charset_normalizer-3.5.3-cp311-cp311-win_amd64.whl.metadata (44 kB)
+Collecting idna<4,>=2.5 (from requests<3.0.0,>=2.0.0->wikipedia==1.4.0->-r requirements.txt (line 14))
+  Downloading idna-3.22-py3-none-any.whl.metadata (7.2 kB)
+Collecting urllib3<3,>=1.26 (from requests<3.0.0,>=2.0.0->wikipedia==1.4.0->-r requirements.txt (line 14))
+  Downloading urllib3-2.8.1-py3-none-any.whl.metadata (6.9 kB)
+Collecting certifi>=2023.5.7 (from requests<3.0.0,>=2.0.0->wikipedia==1.4.0->-r requirements.txt (line 14))
+  Downloading certifi-2026.11.20-py3-none-any.whl.metadata (2.5 kB)
+Collecting contourpy>=1.0.1 (from matplotlib->-r requirements.txt (line 7))
+  Downloading contourpy-1.3.3-cp311-cp311-win_amd64.whl.metadata (5.5 kB)
+Collecting cycler>=0.10 (from matplotlib->-r requirements.txt (line 7))
+  Downloading cycler-0.12.1-py3-none-any.whl.metadata (3.8 kB)
+Collecting fonttools>=4.28.2 (from matplotlib->-r requirements.txt (line 7))
+  Downloading fonttools-4.69.1-cp311-cp311-win_amd64.whl.metadata (150 kB)
+Collecting kiwisolver>=1.3.1 (from matplotlib->-r requirements.txt (line 7))
+  Downloading kiwisolver-1.5.1-cp311-cp311-win_amd64.whl.metadata (5.2 kB)
+Collecting pyparsing>=3 (from matplotlib->-r requirements.txt (line 7))
+  Downloading pyparsing-3.3.4-py3-none-any.whl.metadata (5.8 kB)
+Collecting python-dateutil>=2.7 (from matplotlib->-r requirements.txt (line 7))
+  Downloading python_dateutil-4.0.0-py3-none-any.whl.metadata (7.3 kB)
+Collecting pyrect (from pygetwindow>=0.0.5->pyautogui==0.9.54->-r requirements.txt (line 8))
+  Downloading PyRect-0.2.0.tar.gz (17 kB)
+  Installing build dependencies: started
+  Installing build dependencies: finished with status 'done'
+  Getting requirements to build wheel: started
+  Getting requirements to build wheel: finished with status 'done'
+  Preparing metadata (pyproject.toml): started
+  Preparing metadata (pyproject.toml): finished with status 'done'
+Collecting tzdata (from python-dateutil>=2.7->matplotlib->-r requirements.txt (line 7))
+  Downloading tzdata-2026.6-py2.py3-none-any.whl.metadata (1.4 kB)
+Collecting cffi (from sounddevice>=0.4.4->mediapipe==0.10.21->-r requirements.txt (line 4))
+  Downloading cffi-2.1.1-cp311-cp311-win_amd64.whl.metadata (2.6 kB)
+Collecting soupsieve>=1.6.1 (from beautifulsoup4->wikipedia==1.4.0->-r requirements.txt (line 14))
+  Downloading soupsieve-4.1.6-py3-none-any.whl.metadata (4.4 kB)
+Collecting pycparser (from cffi->sounddevice>=0.4.4->mediapipe==0.10.21->-r requirements.txt (line 4))
+  Downloading pycparser-3.12-py3-none-any.whl.metadata (9.7 kB)
+Collecting blinker>=1.9.0 (from Flask->pywhatkit==5.4->-r requirements.txt (line 15))
+  Downloading blinker-1.9.0-py3-none-any.whl.metadata (1.6 kB)
+Collecting click>=8.1.3 (from Flask->pywhatkit==5.4->-r requirements.txt (line 15))
+  Downloading click-8.5.1-py3-none-any.whl.metadata (2.6 kB)
+Collecting itsdangerous>=2.2.0 (from Flask->pywhatkit==5.4->-r requirements.txt (line 15))
+  Downloading itsdangerous-2.2.0-py3-none-any.whl.metadata (1.9 kB)
+Collecting jinja2>=3.1.2 (from Flask->pywhatkit==5.4->-r requirements.txt (line 15))
+  Downloading jinja2-3.1.6-py3-none-any.whl.metadata (2.9 kB)
+Collecting markupsafe>=2.1.1 (from Flask->pywhatkit==5.4->-r requirements.txt (line 15))
+  Downloading markupsafe-3.0.4-cp311-cp311-win_amd64.whl.metadata (2.8 kB)
+Collecting werkzeug>=3.1.0 (from Flask->pywhatkit==5.4->-r requirements.txt (line 15))
+  Downloading werkzeug-3.1.9-py3-none-any.whl.metadata (4.1 kB)
+Collecting ml_dtypes>=0.5.0 (from jax->mediapipe==0.10.21->-r requirements.txt (line 4))
+  Downloading ml_dtypes-0.7.0-cp311-cp311-win_amd64.whl.metadata (11 kB)
+Collecting jax (from mediapipe==0.10.21->-r requirements.txt (line 4))
+  Downloading jax-0.10.1-py3-none-any.whl.metadata (13 kB)
+Collecting jaxlib (from mediapipe==0.10.21->-r requirements.txt (line 4))
+  Downloading jaxlib-0.10.1-cp311-cp311-win_amd64.whl.metadata (1.4 kB)
+INFO: pip is looking at multiple versions of jax to determine which version is compatible with other requirements. This could take a while.
+Collecting jax (from mediapipe==0.10.21->-r requirements.txt (line 4))
+  Downloading jax-0.10.0-py3-none-any.whl.metadata (13 kB)
+Collecting jaxlib (from mediapipe==0.10.21->-r requirements.txt (line 4))
+  Downloading jaxlib-0.10.0-cp311-cp311-win_amd64.whl.metadata (1.4 kB)
+Collecting jax (from mediapipe==0.10.21->-r requirements.txt (line 4))
+  Downloading jax-0.9.2-py3-none-any.whl.metadata (13 kB)
+Collecting jaxlib (from mediapipe==0.10.21->-r requirements.txt (line 4))
+  Downloading jaxlib-0.9.2-cp311-cp311-win_amd64.whl.metadata (1.4 kB)
+Collecting jax (from mediapipe==0.10.21->-r requirements.txt (line 4))
+  Downloading jax-0.9.1-py3-none-any.whl.metadata (13 kB)
+Collecting jaxlib (from mediapipe==0.10.21->-r requirements.txt (line 4))
+  Downloading jaxlib-0.9.1-cp311-cp311-win_amd64.whl.metadata (1.4 kB)
+Collecting jax (from mediapipe==0.10.21->-r requirements.txt (line 4))
+  Downloading jax-0.9.0.1-py3-none-any.whl.metadata (13 kB)
+Collecting jaxlib (from mediapipe==0.10.21->-r requirements.txt (line 4))
+  Downloading jaxlib-0.9.0.1-cp311-cp311-win_amd64.whl.metadata (1.4 kB)
+Collecting jax (from mediapipe==0.10.21->-r requirements.txt (line 4))
+  Downloading jax-0.9.0-py3-none-any.whl.metadata (13 kB)
+Collecting jaxlib (from mediapipe==0.10.21->-r requirements.txt (line 4))
+  Downloading jaxlib-0.9.0-cp311-cp311-win_amd64.whl.metadata (1.4 kB)
+Collecting jax (from mediapipe==0.10.21->-r requirements.txt (line 4))
+  Downloading jax-0.8.3-py3-none-any.whl.metadata (13 kB)
+Collecting jaxlib (from mediapipe==0.10.21->-r requirements.txt (line 4))
+  Downloading jaxlib-0.8.3-cp311-cp311-win_amd64.whl.metadata (1.4 kB)
+INFO: pip is still looking at multiple versions of jax to determine which version is compatible with other requirements. This could take a while.
+Collecting jax (from mediapipe==0.10.21->-r requirements.txt (line 4))
+  Downloading jax-0.8.2-py3-none-any.whl.metadata (13 kB)
+Collecting jaxlib (from mediapipe==0.10.21->-r requirements.txt (line 4))
+  Downloading jaxlib-0.8.2-cp311-cp311-win_amd64.whl.metadata (1.4 kB)
+Collecting jax (from mediapipe==0.10.21->-r requirements.txt (line 4))
+  Downloading jax-0.8.1-py3-none-any.whl.metadata (13 kB)
+Collecting jaxlib (from mediapipe==0.10.21->-r requirements.txt (line 4))
+  Downloading jaxlib-0.8.1-cp311-cp311-win_amd64.whl.metadata (1.4 kB)
+Collecting jax (from mediapipe==0.10.21->-r requirements.txt (line 4))
+  Downloading jax-0.8.0-py3-none-any.whl.metadata (13 kB)
+Collecting jaxlib (from mediapipe==0.10.21->-r requirements.txt (line 4))
+  Downloading jaxlib-0.8.0-cp311-cp311-win_amd64.whl.metadata (1.4 kB)
+Collecting jax (from mediapipe==0.10.21->-r requirements.txt (line 4))
+  Downloading jax-0.7.2-py3-none-any.whl.metadata (13 kB)
+Collecting jaxlib (from mediapipe==0.10.21->-r requirements.txt (line 4))
+  Downloading jaxlib-0.7.2-cp311-cp311-win_amd64.whl.metadata (1.4 kB)
+Collecting jax (from mediapipe==0.10.21->-r requirements.txt (line 4))
+  Downloading jax-0.7.1-py3-none-any.whl.metadata (13 kB)
+Collecting jaxlib (from mediapipe==0.10.21->-r requirements.txt (line 4))
+  Downloading jaxlib-0.7.1-cp311-cp311-win_amd64.whl.metadata (1.3 kB)
+Collecting opt_einsum (from jax->mediapipe==0.10.21->-r requirements.txt (line 4))
+  Downloading opt_einsum-3.4.0-py3-none-any.whl.metadata (6.3 kB)
+Collecting scipy>=1.12 (from jax->mediapipe==0.10.21->-r requirements.txt (line 4))
+  Downloading scipy-1.17.1-cp311-cp311-win_amd64.whl.metadata (60 kB)
+Collecting ml_dtypes>=0.5.0 (from jax->mediapipe==0.10.21->-r requirements.txt (line 4))
+  Downloading ml_dtypes-0.6.0-cp311-cp311-win_amd64.whl.metadata (8.8 kB)
+INFO: pip is looking at multiple versions of ml-dtypes to determine which version is compatible with other requirements. This could take a while.
+  Downloading ml_dtypes-0.5.4-cp311-cp311-win_amd64.whl.metadata (9.2 kB)
+Collecting pyperclip (from mouseinfo->pyautogui==0.9.54->-r requirements.txt (line 8))
+  Downloading pyperclip-1.11.0-py3-none-any.whl.metadata (2.4 kB)
+Collecting opencv-contrib-python (from mediapipe==0.10.21->-r requirements.txt (line 4))
+  Downloading opencv_contrib_python-5.0.0.93-cp37-abi3-win_amd64.whl.metadata (20 kB)
+INFO: pip is looking at multiple versions of opencv-contrib-python to determine which version is compatible with other requirements. This could take a while.
+  Downloading opencv_contrib_python-4.14.0.94-cp37-abi3-win_amd64.whl.metadata (20 kB)
+  Downloading opencv_contrib_python-4.13.0.92-cp37-abi3-win_amd64.whl.metadata (20 kB)
+  Downloading opencv_contrib_python-4.13.0.90-cp37-abi3-win_amd64.whl.metadata (20 kB)
+  Downloading opencv_contrib_python-4.12.0.88-cp37-abi3-win_amd64.whl.metadata (20 kB)
+  Downloading opencv_contrib_python-4.11.0.86-cp37-abi3-win_amd64.whl.metadata (20 kB)
+Downloading mediapipe-0.10.21-cp311-cp311-win_amd64.whl (51.0 MB)
+   ---------------------------------------- 51.0/51.0 MB 3.6 MB/s  0:00:14
+Downloading opencv_python-4.11.0.86-cp37-abi3-win_amd64.whl (39.5 MB)
+   ---------------------------------------- 39.5/39.5 MB 3.0 MB/s  0:00:13
+Downloading speechrecognition-3.16.1-py3-none-any.whl (32.9 MB)
+   ---------------------------------------- 32.9/32.9 MB 2.5 MB/s  0:00:13
+Downloading PyAudio-0.2.14-cp311-cp311-win_amd64.whl (164 kB)
+Downloading pyttsx3-2.99-py3-none-any.whl (32 kB)
+Downloading pywhatkit-5.4-py3-none-any.whl (15 kB)
+Downloading customtkinter-5.2.2-py3-none-any.whl (296 kB)
+Downloading pyinstaller-6.20.0-py3-none-win_amd64.whl (1.4 MB)
+   ---------------------------------------- 1.4/1.4 MB 5.2 MB/s  0:00:00
+Downloading numpy-1.26.4-cp311-cp311-win_amd64.whl (15.8 MB)
+   ---------------------------------------- 15.8/15.8 MB 3.7 MB/s  0:00:04
+Downloading protobuf-4.25.9-cp310-abi3-win_amd64.whl (413 kB)
+Downloading requests-2.34.2-py3-none-any.whl (73 kB)
+Downloading charset_normalizer-3.5.3-cp311-cp311-win_amd64.whl (212 kB)
+Downloading idna-3.22-py3-none-any.whl (70 kB)
+Downloading urllib3-2.8.1-py3-none-any.whl (137 kB)
+Downloading matplotlib-3.11.2-cp311-cp311-win_amd64.whl (9.3 MB)
+   ---------------------------------------- 9.3/9.3 MB 3.7 MB/s  0:00:02
+Downloading comtypes-1.5.0-py3-none-any.whl (325 kB)
+Downloading pywin32-312-cp311-cp311-win_amd64.whl (6.9 MB)
+   ---------------------------------------- 6.9/6.9 MB 3.7 MB/s  0:00:01
+Downloading psutil-7.2.2-cp37-abi3-win_amd64.whl (137 kB)
+Downloading pyjokes-0.8.3-py3-none-any.whl (47 kB)
+Downloading pillow-13.0.0-cp311-cp311-win_amd64.whl (7.3 MB)
+   ---------------------------------------- 7.3/7.3 MB 3.8 MB/s  0:00:01
+Downloading attrs-26.1.0-py3-none-any.whl (67 kB)
+Downloading certifi-2026.11.20-py3-none-any.whl (127 kB)
+Downloading contourpy-1.3.3-cp311-cp311-win_amd64.whl (225 kB)
+Downloading cycler-0.12.1-py3-none-any.whl (8.3 kB)
+Downloading flatbuffers-26.12.11-py3-none-any.whl (30 kB)
+Downloading fonttools-4.69.1-cp311-cp311-win_amd64.whl (1.9 MB)
+   ---------------------------------------- 1.9/1.9 MB 4.1 MB/s  0:00:00
+Downloading kiwisolver-1.5.1-cp311-cp311-win_amd64.whl (70 kB)
+Downloading packaging-26.4-py3-none-any.whl (140 kB)
+Downloading pefile-2024.8.26-py3-none-any.whl (74 kB)
+Downloading pyinstaller_hooks_contrib-2026.11-py3-none-any.whl (469 kB)
+Downloading pyparsing-3.3.4-py3-none-any.whl (124 kB)
+Downloading python_dateutil-4.0.0-py3-none-any.whl (92 kB)
+Downloading pywin32_ctypes-0.2.3-py3-none-any.whl (30 kB)
+Downloading sounddevice-0.5.6-py3-none-win_amd64.whl (1.0 MB)
+   ---------------------------------------- 1.0/1.0 MB 3.2 MB/s  0:00:00
+Downloading absl_py-2.5.1-py3-none-any.whl (137 kB)
+Downloading altgraph-0.17.5-py2.py3-none-any.whl (21 kB)
+Downloading beautifulsoup4-4.15.0-py3-none-any.whl (109 kB)
+Downloading soupsieve-4.1.6-py3-none-any.whl (66 kB)
+Downloading typing_extensions-4.16.0-py3-none-any.whl (45 kB)
+Downloading cffi-2.1.1-cp311-cp311-win_amd64.whl (185 kB)
+Downloading darkdetect-0.8.0-py3-none-any.whl (9.0 kB)
+Downloading flask-3.1.3-py3-none-any.whl (103 kB)
+Downloading blinker-1.9.0-py3-none-any.whl (8.5 kB)
+Downloading click-8.5.1-py3-none-any.whl (126 kB)
+Downloading itsdangerous-2.2.0-py3-none-any.whl (16 kB)
+Downloading jinja2-3.1.6-py3-none-any.whl (134 kB)
+Downloading markupsafe-3.0.4-cp311-cp311-win_amd64.whl (14 kB)
+Downloading werkzeug-3.1.9-py3-none-any.whl (228 kB)
+Downloading jax-0.7.1-py3-none-any.whl (2.8 MB)
+   ---------------------------------------- 2.8/2.8 MB 3.3 MB/s  0:00:00
+Downloading jaxlib-0.7.1-cp311-cp311-win_amd64.whl (61.2 MB)
+   ---------------------------------------- 61.2/61.2 MB 3.6 MB/s  0:00:17
+Downloading ml_dtypes-0.5.4-cp311-cp311-win_amd64.whl (210 kB)
+Downloading scipy-1.17.1-cp311-cp311-win_amd64.whl (36.6 MB)
+   ---------------------------------------- 36.6/36.6 MB 3.4 MB/s  0:00:10
+Downloading opencv_contrib_python-4.11.0.86-cp37-abi3-win_amd64.whl (46.2 MB)
+   ---------------------------------------- 46.2/46.2 MB 3.8 MB/s  0:00:12
+Downloading opt_einsum-3.4.0-py3-none-any.whl (71 kB)
+Downloading pycparser-3.12-py3-none-any.whl (62 kB)
+Downloading pymsgbox-2.0.1-py3-none-any.whl (10.0 kB)
+Downloading pyperclip-1.11.0-py3-none-any.whl (11 kB)
+Downloading pypiwin32-223-py3-none-any.whl (1.7 kB)
+Downloading sentencepiece-0.2.3-cp311-cp311-win_amd64.whl (1.7 MB)
+   ---------------------------------------- 1.7/1.7 MB 2.5 MB/s  0:00:00
+Downloading tzdata-2026.6-py2.py3-none-any.whl (348 kB)
+Building wheels for collected packages: pyautogui, wikipedia, pygetwindow, pyscreeze, pytweening, mouseinfo, pyrect
+  Building wheel for pyautogui (pyproject.toml): started
+  Building wheel for pyautogui (pyproject.toml): finished with status 'done'
+  Created wheel for pyautogui: filename=pyautogui-0.9.54-py3-none-any.whl size=37707 sha256=d771a856a040b2967184b68a6128482bc18368b77e59487575a7d9d360e845e1
+  Stored in directory: D:\GestureMouse_App\tmp\pip-ephem-wheel-cache-irwhe6kh\wheels\95\dc\b1\fe122b791e0db8bf439a0e6e1d2628e48f10bf430cae13521b
+  Building wheel for wikipedia (pyproject.toml): started
+  Building wheel for wikipedia (pyproject.toml): finished with status 'done'
+  Created wheel for wikipedia: filename=wikipedia-1.4.0-py3-none-any.whl size=11785 sha256=32130ff5b6b875c1629d9f301d8518609e8b0c9e9fa96b73ae1a46ffcd36d5ce
+  Stored in directory: D:\GestureMouse_App\tmp\pip-ephem-wheel-cache-irwhe6kh\wheels\8f\ab\cb\45ccc40522d3a1c41e1d2ad53b8f33a62f394011ec38cd71c6
+  Building wheel for pygetwindow (pyproject.toml): started
+  Building wheel for pygetwindow (pyproject.toml): finished with status 'done'
+  Created wheel for pygetwindow: filename=pygetwindow-0.0.9-py3-none-any.whl size=11137 sha256=acb52e5b5e56d285d979d532e29c623da877e4e6ca81b30f76a7ca63eae0f24e
+  Stored in directory: D:\GestureMouse_App\tmp\pip-ephem-wheel-cache-irwhe6kh\wheels\07\75\0b\7ca0b598eb4c21d43ba4bcc78a0538dfcf803a5997da33bc19
+  Building wheel for pyscreeze (pyproject.toml): started
+  Building wheel for pyscreeze (pyproject.toml): finished with status 'done'
+  Created wheel for pyscreeze: filename=pyscreeze-1.0.1-py3-none-any.whl size=14481 sha256=4ad172a41253d2686efba69fc6e88af2ddbe5fcc39e536a6d183ce2d5e6a2492
+  Stored in directory: D:\GestureMouse_App\tmp\pip-ephem-wheel-cache-irwhe6kh\wheels\cd\e3\dd\267b393d8e8f607e47194942740d080d9bfd835cd4375a3de1
+  Building wheel for pytweening (pyproject.toml): started
+  Building wheel for pytweening (pyproject.toml): finished with status 'done'
+  Created wheel for pytweening: filename=pytweening-1.2.0-py3-none-any.whl size=8135 sha256=fb387a0ea436bf2b0d948fc8e9495a4e4f118ec9025af43a391bb294ffb80774
+  Stored in directory: D:\GestureMouse_App\tmp\pip-ephem-wheel-cache-irwhe6kh\wheels\db\81\dc\0d61a3c9614f288e057ab63924e2a49edbeed4ffc916dcda1e
+  Building wheel for mouseinfo (pyproject.toml): started
+  Building wheel for mouseinfo (pyproject.toml): finished with status 'done'
+  Created wheel for mouseinfo: filename=mouseinfo-0.1.3-py3-none-any.whl size=10959 sha256=c6b76277352bfe1a0fa18a50c1a187a2e60128a0cf76ee2d7da6a11c754ba368
+  Stored in directory: D:\GestureMouse_App\tmp\pip-ephem-wheel-cache-irwhe6kh\wheels\20\0b\7f\939ac9ff785b09951c706150537572c00123412f260a6024f3
+  Building wheel for pyrect (pyproject.toml): started
+  Building wheel for pyrect (pyproject.toml): finished with status 'done'
+  Created wheel for pyrect: filename=pyrect-0.2.0-py2.py3-none-any.whl size=11304 sha256=01e654d5ad87507559d9412ef213b50f8a658f1c2906b1c4ca5c401eeebbb61e
+  Stored in directory: D:\GestureMouse_App\tmp\pip-ephem-wheel-cache-irwhe6kh\wheels\c4\e9\fc\b7a666dd4f9a3168fb44d643079b41d36ddab52f470707e820
+Successfully built pyautogui wikipedia pygetwindow pyscreeze pytweening mouseinfo pyrect
+Installing collected packages: pytweening, pyrect, pyperclip, pyaudio, flatbuffers, altgraph, urllib3, tzdata, typing-extensions, soupsieve, sentencepiece, pywin32-ctypes, pywin32, pyparsing, pymsgbox, pyjokes, pygetwindow, pycparser, psutil, protobuf, pillow, pefile, packaging, opt_einsum, numpy, mouseinfo, markupsafe, kiwisolver, itsdangerous, idna, fonttools, darkdetect, cycler, comtypes, click, charset_normalizer, certifi, blinker, attrs, absl-py, werkzeug, SpeechRecognition, scipy, requests, python-dateutil, pyscreeze, pypiwin32, pyinstaller-hooks-contrib, opencv-python, opencv-contrib-python, ml_dtypes, jinja2, customtkinter, contourpy, cffi, beautifulsoup4, wikipedia, sounddevice, pyttsx3, pyinstaller, pyautogui, matplotlib, jaxlib, Flask, pywhatkit, jax, mediapipe
+
+Successfully installed Flask-3.1.3 SpeechRecognition-3.16.1 absl-py-2.5.1 altgraph-0.17.5 attrs-26.1.0 beautifulsoup4-4.15.0 blinker-1.9.0 certifi-2026.11.20 cffi-2.1.1 charset_normalizer-3.5.3 click-8.5.1 comtypes-1.5.0 contourpy-1.3.3 customtkinter-5.2.2 cycler-0.12.1 darkdetect-0.8.0 flatbuffers-26.12.11 fonttools-4.69.1 idna-3.22 itsdangerous-2.2.0 jax-0.7.1 jaxlib-0.7.1 jinja2-3.1.6 kiwisolver-1.5.1 markupsafe-3.0.4 matplotlib-3.11.2 mediapipe-0.10.21 ml_dtypes-0.5.4 mouseinfo-0.1.3 numpy-1.26.4 opencv-contrib-python-4.11.0.86 opencv-python-4.11.0.86 opt_einsum-3.4.0 packaging-26.4 pefile-2024.8.26 pillow-13.0.0 protobuf-4.25.9 psutil-7.2.2 pyaudio-0.2.14 pyautogui-0.9.54 pycparser-3.12 pygetwindow-0.0.9 pyinstaller-6.20.0 pyinstaller-hooks-contrib-2026.11 pyjokes-0.8.3 pymsgbox-2.0.1 pyparsing-3.3.4 pyperclip-1.11.0 pypiwin32-223 pyrect-0.2.0 pyscreeze-1.0.1 python-dateutil-4.0.0 pyttsx3-2.99 pytweening-1.2.0 pywhatkit-5.4 pywin32-312 pywin32-ctypes-0.2.3 requests-2.34.2 scipy-1.17.1 sentencepiece-0.2.3 sounddevice-0.5.6 soupsieve-4.1.6 typing-extensions-4.16.0 tzdata-2026.6 urllib3-2.8.1 werkzeug-3.1.9 wikipedia-1.4.0

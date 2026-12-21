@@ -1,0 +1,20 @@
+# Pinned to versions verified together. mediapipe must stay below 0.10.30:
+# newer releases removed the mp.solutions.hands API this app uses,
+# and 0.10.21 needs numpy 1.x, which needs opencv below 4.12.
+mediapipe==0.10.21
+opencv-python==4.11.0.86
+numpy<2
+matplotlib
+pyautogui==0.9.54
+SpeechRecognition==3.16.1
+pyaudio==0.2.14
+pyttsx3==2.99
+comtypes
+pywin32
+wikipedia==1.4.0
+pywhatkit==5.4
+psutil
+pyjokes
+customtkinter==5.2.2
+pillow
+pyinstaller==6.20.0
